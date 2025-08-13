@@ -1,65 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fikreselam Hailu — Architect | Interior Designer | Graphic Artist</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fikreselam Hailu - CV & Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background: linear-gradient(to right, #4b6cb7, #182848);
+            color: white;
+            padding: 60px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header p {
+            margin: 10px 0 20px;
+            font-size: 1.2rem;
+        }
+        header .buttons a {
+            display: inline-block;
+            background: white;
+            color: #182848;
+            padding: 12px 24px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        header .buttons a:hover {
+            background: #ddd;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            margin-bottom: 20px;
+            color: #182848;
+        }
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .portfolio img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .portfolio img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #182848;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Fikreselam Hailu</h1>
-    <p>Architect | Interior Designer | Graphic Artist</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#cv">CV</a>
-      <a href="#portfolio">Portfolio</a>
-    </nav>
-  </header>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>I am an Architect and drawing artist with a passion for minimal, human-centered spaces. I create architectural designs, interior concepts, graphics, and photography that combine functionality with beauty.</p>
-  </section>
+    <header>
+        <h1>Fikreselam Hailu</h1>
+        <p>Architect | Interior Designer | Graphics Designer</p>
+        <div class="buttons">
+            <a href="#cv">View CV</a>
+            <a href="#portfolio">View Portfolio</a>
+        </div>
+    </header>
 
-  <section id="cv">
-    <h2>Curriculum Vitae</h2>
-    <p><strong>Professional Summary:</strong> Multidisciplinary architect and designer with experience delivering residential and commercial projects (G+1–G+4+T). Skilled in 3D visualization, technical drawings, and interior detailing.</p>
-    <h3>Skills</h3>
-    <ul>
-      <li>AutoCAD, SketchUp, Lumion, Photoshop</li>
-      <li>Space planning, façade concepts, branding</li>
-      <li>Time management, client handling, teamwork</li>
-    </ul>
-    <h3>Experience</h3>
-    <p><strong>Architect / Designer</strong> — Company Name, Addis Ababa (2023–Present)</p>
-    <p><strong>Junior Architect</strong> — Studio Name (2021–2023)</p>
-    <h3>Education</h3>
-    <p>BSc in Architecture — University / Year</p>
-    <a href="cv.pdf" download>Download CV</a>
-  </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I am Fikreselam Hailu, a passionate Architect, Interior Designer, and Graphics Designer with a love for photography and creativity. I aim to create designs that inspire and bring ideas to life through unique and functional spaces.</p>
+    </section>
 
-  <section id="portfolio">
-    <h2>Portfolio</h2>
-    <div class="portfolio-grid">
-      <div class="tile" style="background-image:url('images/project1.jpg'); background-size:cover; background-position:center" data-title="Project 1" data-desc="Description of Project 1.">
-        <div class="label">Project 1</div>
-      </div>
-      <div class="tile" style="background-image:url('images/project2.jpg'); background-size:cover; background-position:center" data-title="Project 2" data-desc="Description of Project 2.">
-        <div class="label">Project 2</div>
-      </div>
-      <div class="tile" style="background-image:url('images/project3.jpg'); background-size:cover; background-position:center" data-title="Project 3" data-desc="Description of Project 3.">
-        <div class="label">Project 3</div>
-      </div>
-    </div>
-  </section>
+    <section id="cv">
+        <h2>My CV</h2>
+        <p><strong>Education:</strong> Bachelor’s degree in Architecture.</p>
+        <p><strong>Skills:</strong> AutoCAD, Revit, Photoshop, 3D Max, Photography.</p>
+        <p><strong>Experience:</strong> Worked on multiple residential, commercial, and artistic design projects.</p>
+        <p><a href="cv.pdf" target="_blank">Download Full CV (PDF)</a></p>
+    </section>
 
-  <footer>
-    <p>© <span id="year"></span> Fikreselam Hailu</p>
-  </footer>
+    <section id="portfolio">
+        <h2>Portfolio</h2>
+        <div class="portfolio">
+            <img src="images/project1.jpg" alt="Project 1">
+            <img src="images/project2.jpg" alt="Project 2">
+            <img src="images/project3.jpg" alt="Project 3">
+        </div>
+    </section>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+    <footer>
+        <p>&copy; 2025 Fikreselam Hailu. All Rights Reserved.</p>
+    </footer>
+
 </body>
 </html>
