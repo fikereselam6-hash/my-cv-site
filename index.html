@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fikreselam Hailu — Architect | Interior Designer | Graphic Artist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Fikreselam Hailu</h1>
+    <p>Architect | Interior Designer | Graphic Artist</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#cv">CV</a>
+      <a href="#portfolio">Portfolio</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am an Architect and drawing artist with a passion for minimal, human-centered spaces. I create architectural designs, interior concepts, graphics, and photography that combine functionality with beauty.</p>
+  </section>
+
+  <section id="cv">
+    <h2>Curriculum Vitae</h2>
+    <p><strong>Professional Summary:</strong> Multidisciplinary architect and designer with experience delivering residential and commercial projects (G+1–G+4+T). Skilled in 3D visualization, technical drawings, and interior detailing.</p>
+    <h3>Skills</h3>
+    <ul>
+      <li>AutoCAD, SketchUp, Lumion, Photoshop</li>
+      <li>Space planning, façade concepts, branding</li>
+      <li>Time management, client handling, teamwork</li>
+    </ul>
+    <h3>Experience</h3>
+    <p><strong>Architect / Designer</strong> — Company Name, Addis Ababa (2023–Present)</p>
+    <p><strong>Junior Architect</strong> — Studio Name (2021–2023)</p>
+    <h3>Education</h3>
+    <p>BSc in Architecture — University / Year</p>
+    <a href="cv.pdf" download>Download CV</a>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="tile" style="background-image:url('images/project1.jpg'); background-size:cover; background-position:center" data-title="Project 1" data-desc="Description of Project 1.">
+        <div class="label">Project 1</div>
+      </div>
+      <div class="tile" style="background-image:url('images/project2.jpg'); background-size:cover; background-position:center" data-title="Project 2" data-desc="Description of Project 2.">
+        <div class="label">Project 2</div>
+      </div>
+      <div class="tile" style="background-image:url('images/project3.jpg'); background-size:cover; background-position:center" data-title="Project 3" data-desc="Description of Project 3.">
+        <div class="label">Project 3</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Fikreselam Hailu</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
